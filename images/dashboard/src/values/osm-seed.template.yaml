@@ -5,7 +5,6 @@ osm-seed:
   AWS_SSL_ARN: 'none'
   serviceType: ClusterIP
   domain: {{BOX_NAME}}.{{SANDBOX_DOMAIN}}
-  adminEmail: osm-sandbox-admins@googlegroups.com
   db:
     enabled: true
     nodeSelector:
