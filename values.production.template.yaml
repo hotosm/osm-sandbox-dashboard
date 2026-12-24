@@ -1,6 +1,5 @@
 environment: production
 serviceType: ClusterIP
-adminEmail: admin@osmsandbox.us
 
 ssl_certificate:
   create_cert: false

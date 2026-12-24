@@ -41,7 +41,6 @@ AWS_SSL_ARN: false
 # SSL separately.
 # serviceType: NodePort
 serviceType: clusterIP
-createClusterIssuer: true
 # Domain that is pointed to the clusterIP
 # You will need to create an A record like *.osmseed.example.com pointed to the ClusterIP
 # Then, the cluster configuration will setup services at their respective subdomains:
@@ -50,14 +49,6 @@ createClusterIssuer: true
 # - nominatim.osmseed.example.com
 # - etc.
 domain: dev.osmseed.org
-# ====================================================================================================
-# Configuration for Lets Encrypt setup
-# ====================================================================================================
-
-# Admin Email address used when generating Lets Encrypt certificates.
-# You will be notified of expirations, etc. on this email address.
-adminEmail: admin@osmseed.org
-# ====================================================================================================
 # ====================================================================================================
 # ==================================Pods Configurations===============================================
 # ====================================================================================================
